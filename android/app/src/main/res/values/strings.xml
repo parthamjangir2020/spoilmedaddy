@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">SpoilmeDaddy</string>
+
+    <string name="facebook_app_id">787830400859039</string>
+
+    <string name="facebook_client_token">7d3c6dcdabd098b63b1c0c8cd3ea501e</string>
+
+    <string name="fb_login_protocol_scheme">fb787830400859039</string>
+
+    <string name="flutter_downloader_notification_started">Download started</string>
+    <string name="flutter_downloader_notification_in_progress">Download in progress</string>
+    <string name="flutter_downloader_notification_canceled">Download canceled</string>
+    <string name="flutter_downloader_notification_failed">Download failed</string>
+    <string name="flutter_downloader_notification_complete">Download complete</string>
+    <string name="flutter_downloader_notification_paused">Download paused</string>
+</resources>

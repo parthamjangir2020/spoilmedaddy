@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude sensitive data from backup -->
+    <exclude domain="sharedpref" path="flutter.secure_storage" />
+    <exclude domain="database" path="secure_storage.db" />
+    <exclude domain="file" path="cache/" />
+    <exclude domain="file" path="tmp/" />
+</full-backup-content>

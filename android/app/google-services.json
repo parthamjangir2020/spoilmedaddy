@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "241277007407",
+    "project_id": "spoilmedaddy-b6fe9",
+    "storage_bucket": "spoilmedaddy-b6fe9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:241277007407:android:dd190b76aa335b1657f8da",
+        "android_client_info": {
+          "package_name": "com.ttinfotechs.spoilmedaddy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "241277007407-2509cckhn803tod9mvspa3k3rmbj1um2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcmCHgclRJ3re6A6tyXtiUmCa3zP2VMmE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "241277007407-2509cckhn803tod9mvspa3k3rmbj1um2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
